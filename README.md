@@ -1,6 +1,10 @@
 # hello-mcp
 
-A minimal MCP server (one `hello` tool) in TypeScript, running on Cloudflare Workers.
+A small MCP server in TypeScript, running on Cloudflare Workers. Tools:
+
+- `greet(name)`: a tool with input
+- `weather(city)`: wraps the free Open-Meteo API
+- `remember(key, value)` / `recall(key?)`: notes kept in Cloudflare KV, so they last between chats
 
 ```sh
 npm install

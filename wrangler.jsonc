@@ -2,5 +2,7 @@
   "name": "hello-mcp",
   "main": "src/index.ts",
   "compatibility_date": "2026-12-01",
-  "compatibility_flags": ["nodejs_compat"]
+  "compatibility_flags": ["nodejs_compat"],
+  // No "id" needed: wrangler creates the KV namespace on the first deploy.
+  "kv_namespaces": [{ "binding": "MEMORY" }]
 }
